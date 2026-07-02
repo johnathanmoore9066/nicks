@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nick’s House of Pizza — Greek &amp; Italian Kitchen · West Columbia, SC</title>
+  <meta name="description" content="Family-owned Greek &amp; Italian restaurant on Sunset Blvd in West Columbia, SC. Hand-tossed pizza, gyros, souvlaki, homemade lasagna &amp; baklava. Est. 1998.">
+
+  <meta property="og:title" content="Nick’s House of Pizza — West Columbia, SC">
+  <meta property="og:description" content="Greek family cooking &amp; hand-tossed pizza on Sunset Boulevard since 1998.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/pizza.jpg">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231f2a44'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-style='italic' font-size='38' fill='%23f5efe3' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Nick's House of Pizza Restaurant",
+    "servesCuisine": ["Greek", "Italian", "Pizza"],
+    "telephone": "+1-803-794-9240",
+    "faxNumber": "+1-803-794-8134",
+    "email": "info@nickshouseofpizzarestaurant.com",
+    "url": "https://www.nickshouseofpizzarestaurant.com",
+    "foundingDate": "1998",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1082A Sunset Blvd",
+      "addressLocality": "West Columbia",
+      "addressRegion": "SC",
+      "postalCode": "29169",
+      "addressCountry": "US"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "11:00", "closes": "21:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "11:30", "closes": "21:00" }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <span class="loader-eyebrow">Est. 1998 · West Columbia</span>
+      <span class="loader-word">Nick’s</span>
+      <span class="loader-line"></span>
+    </div>
+  </div>
+
+  <!-- Grain -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Header (outside scroll container so position:fixed works with Locomotive) -->
+  <header class="site-header" id="site-header">
+    <a class="brand" href="#top" data-scrollto>
+      <span class="brand-name">Nick’s</span>
+      <span class="brand-sub">House of Pizza</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#story" data-scrollto>Story</a>
+      <a href="#menu" data-scrollto>Menu</a>
+      <a href="#visit" data-scrollto>Visit</a>
+    </nav>
+    <div class="header-right">
+      <a class="header-phone" href="tel:+18037949240"><span class="phone-label">Call ahead</span> 803-794-9240</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile overlay nav -->
+  <div class="nav-overlay" id="nav-overlay" aria-hidden="true">
+    <nav aria-label="Mobile">
+      <a href="#story" data-scrollto><em>01</em> Story</a>
+      <a href="#menu" data-scrollto><em>02</em> Menu</a>
+      <a href="#visit" data-scrollto><em>03</em> Visit</a>
+    </nav>
+    <div class="nav-overlay-foot">
+      <a href="tel:+18037949240">803-794-9240</a>
+      <p>1082A Sunset Blvd · West Columbia, SC</p>
+    </div>
+  </div>
+
+  <main data-scroll-container id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" data-scroll-section>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow hero-eb"><span class="eb-rule"></span>Est. 1998 · West Columbia, South Carolina</p>
+          <h1 class="hero-title">
+            <span class="hero-script">Nick’s</span>
+            <span class="hero-caps">House <i>of</i> Pizza</span>
+          </h1>
+          <p class="hero-sub">A Greek family kitchen on Sunset Boulevard — hand-tossed pies, slow-simmered sauces, and gyros carved the way they make them back home in Piraeus.</p>
+          <div class="hero-cta">
+            <a class="btn btn-solid" href="#menu" data-scrollto>Browse the menu</a>
+            <a class="btn btn-ghost" href="tel:+18037949240">Call ahead · 803-794-9240</a>
+          </div>
+          <p class="hero-greek" lang="el">Καλώς ήρθατε <span lang="en">— welcome, y’all.</span></p>
+        </div>
+        <div class="hero-media" data-scroll data-scroll-speed="-1.5">
+          <div class="hero-arch">
+            <img src="images/pizza.jpg" alt="Two hand-tossed pizzas with fresh basil, straight from the oven">
+          </div>
+          <span class="stamp-drift" data-scroll data-scroll-speed="1"><span class="hero-stamp">Οικογένεια<br><em>family-owned<br>&amp; operated</em></span></span>
+        </div>
+      </div>
+      <div class="hero-foot">
+        <span class="scroll-cue">Scroll<span class="cue-line"></span></span>
+        <span class="hero-hours">Mon–Fri 11–9 · Sat 11:30–9 · Sun closed</span>
+      </div>
+      <div class="fret fret-cream" aria-hidden="true"></div>
+    </section>
+
+    <!-- ============ STATEMENT ============ -->
+    <section class="statement" data-scroll-section>
+      <p class="statement-line reveal" data-scroll>
+        Greek family cooking and hand-tossed pizza on Sunset&nbsp;Boulevard <em>since 1998.</em>
+      </p>
+    </section>
+
+    <!-- ============ STORY ============ -->
+    <section class="story" id="story" data-scroll-section>
+      <span class="ghost-word" lang="el" data-scroll data-scroll-speed="-2" aria-hidden="true">ΠΕΙΡΑΙΑΣ</span>
+
+      <div class="story-head container reveal" data-scroll>
+        <p class="eyebrow"><span class="eb-rule"></span>Our story</p>
+        <h2 class="display">From Piraeus, <em>with love.</em></h2>
+      </div>
+
+      <div class="story-row container">
+        <div class="story-text reveal" data-scroll>
+          <span class="story-year" aria-hidden="true">’60s</span>
+          <h3>A port-side childhood</h3>
+          <p>The Nick’s story begins in Piraeus, Greece — the lovely port-side neighbor of Athens. That’s where owner Nick Gabriel grew up, learning to cook traditional Greek food at his family’s elbow. His son and co-owner Andrew was born there too, and the family’s roots run up into Evritania, Greece’s wild mountain country — a region with a culture, and a flavor, all its own.</p>
+        </div>
+        <figure class="story-media reveal" data-scroll>
+          <div class="arch" data-scroll data-scroll-speed="1">
+            <img src="images/gyro.jpg" alt="Two gyros wrapped in warm pita, held street-side">
+          </div>
+          <figcaption>Gyros, the way the port city does them.</figcaption>
+        </figure>
+      </div>
+
+      <div class="story-row story-row-flip container">
+        <figure class="story-media reveal" data-scroll>
+          <div class="arch" data-scroll data-scroll-speed="-1">
+            <img src="images/spaghetti.jpg" alt="A fork twirling spaghetti with meat sauce, lifted high off the plate">
+          </div>
+          <figcaption>Slow sauces, homemade since day one.</figcaption>
+        </figure>
+        <div class="story-text reveal" data-scroll>
+          <span class="story-year" aria-hidden="true">1988</span>
+          <h3>Crossing the Atlantic</h3>
+          <p>In 1988, opportunity carried Nick and Andrew to Florence, South Carolina, where Nick opened his first restaurant, <em>Nikos</em> — bringing Greek cooking to a corner of the state that had never tasted anything like it. Florence is also where Nick’s daughter, Constance, was born and raised.</p>
+          <span class="story-year" aria-hidden="true">1998</span>
+          <h3>Home on Sunset Boulevard</h3>
+          <p>In 1998 the family moved to the capital in search of a bigger city — and so Andrew could attend the University of South Carolina <em>(go Cocks!)</em>. They opened the original Nick’s House of Pizza, and they’ve been happy to feed Columbia ever since.</p>
+        </div>
+      </div>
+
+      <div class="story-aside container reveal" data-scroll>
+        <div class="aside-card">
+          <p>Over the years, others have opened nearby with similar concepts — and similar names. There’s still only <strong>one</strong> Nick’s House of Pizza in West Columbia: family-owned, family-operated, and proud of it.</p>
+          <p class="aside-sign">— Nick &amp; Lynn</p>
+        </div>
+        <div class="artifact-drift" data-scroll data-scroll-speed="0.6">
+          <figure class="card-artifact">
+            <img src="images/business-card.png" alt="Nick’s House of Pizza business card — the same design since opening day">
+            <figcaption>On the counter since day one.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <section class="marquee" data-scroll-section aria-hidden="true">
+      <div class="marquee-track" data-scroll data-scroll-direction="horizontal" data-scroll-speed="4">
+        <div class="marquee-drift">
+          <span>Hand-Tossed Pizza</span><i>·</i><span>Gyros off the Spit</span><i>·</i><span>Souvlaki</span><i>·</i><span>Homemade Lasagna</span><i>·</i><span>Baklava</span><i>·</i><span lang="el">Στην υγειά μας!</span><i>·</i>
+          <span>Hand-Tossed Pizza</span><i>·</i><span>Gyros off the Spit</span><i>·</i><span>Souvlaki</span><i>·</i><span>Homemade Lasagna</span><i>·</i><span>Baklava</span><i>·</i><span lang="el">Στην υγειά μας!</span><i>·</i>
+          <span>Hand-Tossed Pizza</span><i>·</i><span>Gyros off the Spit</span><i>·</i><span>Souvlaki</span><i>·</i><span>Homemade Lasagna</span><i>·</i><span>Baklava</span><i>·</i><span lang="el">Στην υγειά μας!</span><i>·</i>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MENU ============ -->
+    <section class="menu-section" id="menu" data-scroll-section>
+      <div class="menu-head container reveal" data-scroll>
+        <p class="eyebrow"><span class="eb-rule"></span>The menu</p>
+        <h2 class="display">Everything, <em>homemade.</em></h2>
+        <p class="menu-ribbon">For faster take-out, call ahead — <a href="tel:+18037949240">803-794-9240</a>. Prices &amp; daily specials at the counter.</p>
+      </div>
+
+      <div class="menu-layout container">
+        <div class="menu-index-col">
+          <aside class="menu-index" id="menu-index" aria-label="Menu sections">
+            <p class="menu-index-label">On the menu</p>
+            <ol>
+              <li><a href="#g-appetizers" data-scrollto>Appetizers</a></li>
+              <li><a href="#g-pizza" data-scrollto>Pizza</a></li>
+              <li><a href="#g-strombolis" data-scrollto>Strombolis</a></li>
+              <li><a href="#g-greek" data-scrollto>Greek Kitchen</a></li>
+              <li><a href="#g-italian" data-scrollto>Baked Italian</a></li>
+              <li><a href="#g-grill" data-scrollto>From the Grill</a></li>
+              <li><a href="#g-subs" data-scrollto>Subs &amp; Sandwiches</a></li>
+              <li><a href="#g-wings" data-scrollto>Wings &amp; Tenders</a></li>
+              <li><a href="#g-salads" data-scrollto>Salads &amp; Sides</a></li>
+              <li><a href="#g-sweets" data-scrollto>Kids, Sweets &amp; Sips</a></li>
+            </ol>
+          </aside>
+        </div>
+
+        <div class="menu-groups">
+
+          <!-- 01 APPETIZERS -->
+          <section class="menu-group reveal" id="g-appetizers" data-scroll>
+            <header class="group-head">
+              <span class="group-num">01</span>
+              <h3>Appetizers</h3>
+            </header>
+            <div class="cat-items">
+              <article class="menu-item"><h4>Cheese Sticks</h4><p>Golden mozzarella sticks with marinara for dipping.</p></article>
+              <article class="menu-item"><h4>Pita Dip</h4><p>Toasted pita bread with cool homemade tzatziki.</p></article>
+              <article class="menu-item"><h4>Eggplant French Fries</h4><p>Crisp-fried eggplant with marinara to dip.</p></article>
+              <article class="menu-item"><h4>Garlic Bread with Cheese</h4><p>Toasted, buttery, and blanketed in melted cheese.</p></article>
+              <article class="menu-item"><h4>Fried Mushrooms</h4><p>Served with ranch.</p></article>
+              <article class="menu-item"><h4>Mad Greek Platter</h4><p>The tour: pita dip, eggplant fries &amp; cheese sticks on one plate.</p></article>
+            </div>
+          </section>
+
+          <!-- 02 PIZZA -->
+          <section class="menu-group reveal" id="g-pizza" data-scroll>
+            <header class="group-head">
+              <span class="group-num">02</span>
+              <h3>Fresh Homemade Pizza</h3>
+              <p class="group-sizes">Small 10″ · Medium 12″ · Large 16″</p>
+            </header>
+            <div class="cat-items">
+              <article class="menu-item"><h4>House Special</h4><p>Pepperoni, sausage, hamburger, onion, bell pepper, mushroom &amp; olive.</p></article>
+              <article class="menu-item"><h4>Nick’s Extra House Special</h4><p>The works: pepperoni, sausage, hamburger, ham, onion, bacon, bell pepper, cooked salami, tomato, mushroom &amp; olive.</p></article>
+              <article class="menu-item"><h4>Vegetarian</h4><p>Bell pepper, tomato, onion, olive &amp; mushroom.</p></article>
+              <article class="menu-item"><h4>Greek Pizza</h4><p>Feta, onion, tomato, olive &amp; gyro meat.</p></article>
+              <article class="menu-item"><h4>Meat Lovers</h4><p>Pepperoni, sausage, ham, hamburger &amp; bacon.</p></article>
+            </div>
+            <div class="build-panel">
+              <h4 class="build-title">Build your own <em>— comes with mozzarella</em></h4>
+              <ol class="build-steps">
+                <li><strong>Pick a size</strong><span>Small 10″, medium 12″, or large 16″</span></li>
+                <li><strong>Pick a sauce</strong><span>Marinara, alfredo — or none at all</span></li>
+                <li><strong>Pile it on</strong><span>Pepperoni, sausage, hamburger, ham, bacon, salami, onion, bell pepper, mushroom</span></li>
+              </ol>
+              <p class="build-note">Extra cheese: feta or mozzarella · Specialty toppings: chicken, gyro, meatballs · Extra meat &amp; extra sauce available</p>
+            </div>
+          </section>
+
+          <!-- 03 STROMBOLIS -->
+          <section class="menu-group reveal" id="g-strombolis" data-scroll>
+            <header class="group-head">
+              <span class="group-num">03</span>
+              <h3>Strombolis</h3>
+              <p class="group-sizes">Small · Large</p>
+            </header>
+            <p class="group-note">Our take on the calzone — stuffed, baked &amp; golden.</p>
+            <div class="cat-items">
+              <article class="menu-item"><h4>Greek Stromboli</h4><p>Gyro meat, tomato &amp; tzatziki sauce.</p></article>
+              <article class="menu-item"><h4>Cheese Stromboli</h4><p>Mozzarella, white cheddar, parmesan, feta &amp; provolone.</p></article>
+              <article class="menu-item"><h4>Meat Lovers Stromboli</h4><p>Pepperoni, sausage, ham &amp; ground beef — sauce &amp; cheese on top.</p></article>
+              <article class="menu-item"><h4>Vegetarian Stromboli</h4><p>Grilled onion, bell pepper, tomato, olive &amp; mushroom, with sauce &amp; cheese.</p></article>
+              <article class="menu-item"><h4>Special Stromboli</h4><p>Pepperoni, sausage, ham, onion, bell pepper &amp; mushroom, with sauce &amp; cheese.</p></article>
+            </div>
+            <p class="cat-note">Extra sauce, extra cheese, or extra meat on any stromboli.</p>
+          </section>
+
+          <!-- 04 GREEK KITCHEN -->
+          <section class="menu-group reveal" id="g-greek" data-scroll>
+            <header class="group-head">
+              <span class="group-num">04</span>
+              <h3>The Greek Kitchen</h3>
+            </header>
+
+            <div class="menu-cat">
+              <h4 class="cat-title">Greek-Style Pasta</h4>
+              <p class="group-note">All Greek-style pasta dishes come with a Greek salad &amp; garlic bread.</p>
+              <div class="cat-items">
+                <article class="menu-item"><h4>Grecian Pasta with Chicken</h4><p>Spaghetti covered with feta, Greek seasoning &amp; olive oil.</p></article>
+                <article class="menu-item"><h4>Country Pasta with Meat Sauce</h4><p>Chicken breast tips with grilled onion, peppers &amp; mushrooms on spaghetti.</p></article>
+              </div>
+            </div>
+
+            <div class="menu-cat">
+              <h4 class="cat-title">Greek Dinners</h4>
+              <div class="cat-items">
+                <article class="menu-item"><h4>Gyro Dinner</h4><p>Lamb, tzatziki, tomato &amp; onion on pita, with your choice of oven potatoes, rice, or french fries — and a Greek salad.</p></article>
+                <article class="menu-item"><h4>Souvlaki Dinner</h4><p>Marinated beef, pork, or chicken breast tips with tzatziki, tomato, onion &amp; pita. Choice of oven potatoes, fries, or rice, plus a Greek salad. Add a second meat for an additional charge.</p></article>
+                <article class="menu-item"><h4>Greek Chicken over Rice</h4><p>Marinated chicken tips with grilled onions, peppers &amp; mushrooms over Greek-style rice. Greek salad &amp; bread.</p></article>
+                <article class="menu-item"><h4>Beef Tips over Rice</h4><p>Marinated beef tips over rice with grilled onions, peppers &amp; mushrooms. Greek salad &amp; bread.</p></article>
+              </div>
+            </div>
+          </section>
+
+          <!-- 05 BAKED ITALIAN -->
+          <section class="menu-group reveal" id="g-italian" data-scroll>
+            <header class="group-head">
+              <span class="group-num">05</span>
+              <h3>Baked Italian Pasta</h3>
+            </header>
+            <p class="group-note">All baked Italian dishes are served with meat sauce &amp; mozzarella (ask for our meatless marinara), plus a Greek salad &amp; garlic bread.</p>
+            <div class="cat-items">
+              <article class="menu-item"><h4>Lasagna</h4><p>Our most popular — homemade and delicious.</p></article>
+              <article class="menu-item"><h4>Pasta Platter</h4><p>Lasagna, manicotti, meat ravioli &amp; cheese ravioli, all on one plate.</p></article>
+              <article class="menu-item"><h4>Manicotti</h4><p>Baked to order.</p></article>
+              <article class="menu-item"><h4>Meat or Cheese Ravioli</h4><p>Your pick, baked under sauce &amp; mozzarella.</p></article>
+              <article class="menu-item"><h4>Chicken Alfredo</h4><p>Grilled chicken &amp; broccoli tossed in alfredo with linguine.</p></article>
+              <article class="menu-item"><h4>Eggplant Parmigiana</h4><p>Served over spaghetti.</p></article>
+              <article class="menu-item"><h4>Spaghetti &amp; Meat Sauce</h4><p>Make it meatless by requesting marinara.</p></article>
+              <article class="menu-item"><h4>Spaghetti with Meatballs</h4><p></p></article>
+              <article class="menu-item"><h4>Spaghetti with Sausage</h4><p></p></article>
+              <article class="menu-item"><h4>Spaghetti with Mushrooms</h4><p></p></article>
+              <article class="menu-item"><h4>Spaghetti Combination</h4><p>Meatballs, sausage &amp; mushrooms over spaghetti.</p></article>
+            </div>
+            <p class="cat-note">Extra meatballs, sausage, mushrooms, cheese, or sauce — $1.15 each.</p>
+          </section>
+
+          <!-- 06 FROM THE GRILL -->
+          <section class="menu-group reveal" id="g-grill" data-scroll>
+            <header class="group-head">
+              <span class="group-num">06</span>
+              <h3>From the Grill</h3>
+            </header>
+            <p class="group-note">Make any entrée <em>Nick’s style</em> — grilled tomatoes &amp; feta on your steak or chicken for $1.25.</p>
+
+            <div class="menu-cat">
+              <h4 class="cat-title">Steaks &amp; More</h4>
+              <div class="cat-items">
+                <article class="menu-item"><h4>Hamburger Steak</h4><p>10 oz. ground-beef steak with potatoes, fries, or rice, plus a Greek salad &amp; garlic bread.</p></article>
+                <article class="menu-item"><h4>Chicken Breast Platter</h4><p>10 oz. marinated &amp; grilled breast with choice of potatoes, fries, or rice, plus a Greek salad &amp; garlic bread.</p></article>
+                <article class="menu-item"><h4>Chicken Tender Dinner</h4><p>Four fried tenders with french fries &amp; a tossed salad.</p></article>
+                <article class="menu-item"><h4>Citrus-Marinated Salmon</h4><p>8 oz., served with rice, Greek salad &amp; bread.</p></article>
+                <article class="menu-item"><h4>Grilled Tilapia</h4><p>Served with rice, Greek salad &amp; bread.</p></article>
+              </div>
+            </div>
+
+            <div class="menu-cat">
+              <h4 class="cat-title">Hamburgers &amp; More</h4>
+              <p class="group-note">All sandwiches come with lettuce, tomato &amp; mayo, and a pickle spear.</p>
+              <div class="cat-items">
+                <article class="menu-item"><h4>Hamburger</h4><p></p></article>
+                <article class="menu-item"><h4>Cheeseburger</h4><p>Add bacon or a second patty for an extra charge.</p></article>
+                <article class="menu-item"><h4>Chicken Breast Melt</h4><p></p></article>
+              </div>
+            </div>
+          </section>
+
+          <!-- 07 SUBS & SANDWICHES -->
+          <section class="menu-group reveal" id="g-subs" data-scroll>
+            <header class="group-head">
+              <span class="group-num">07</span>
+              <h3>Subs &amp; Sandwiches</h3>
+            </header>
+            <p class="group-note">All subs &amp; sandwiches come with a pickle. Add french fries for $1.75.</p>
+
+            <div class="menu-cat">
+              <h4 class="cat-title">Greek Pita Sandwiches</h4>
+              <div class="cat-items">
+                <article class="menu-item"><h4>Gyro Sandwich</h4><p>Lamb, homemade tzatziki, tomato, onion &amp; lettuce on warm pita.</p></article>
+                <article class="menu-item"><h4>Souvlaki Sandwich</h4><p>Your choice of marinated chicken, pork, or beef with tzatziki, lettuce, tomato &amp; onion on pita.</p></article>
+              </div>
+            </div>
+
+            <div class="menu-cat">
+              <h4 class="cat-title">Hot Oven Subs <span class="cat-sizes">Small · Large</span></h4>
+              <div class="cat-items">
+                <article class="menu-item"><h4>Turkey</h4><p>Lettuce, tomato, onion, mayo, provolone &amp; house dressing.</p></article>
+                <article class="menu-item"><h4>Ham</h4><p>Lettuce, tomato, onion, mayo, provolone &amp; house dressing.</p></article>
+                <article class="menu-item"><h4>Roast Beef</h4><p>Lettuce, tomato, onion, mayo, provolone &amp; house dressing.</p></article>
+                <article class="menu-item"><h4>Grilled Chicken</h4><p>Chicken tips with lettuce, tomato, mayo &amp; provolone.</p></article>
+                <article class="menu-item"><h4>B.L.T.</h4><p>Bacon, lettuce, tomato, mayo &amp; provolone.</p></article>
+                <article class="menu-item"><h4>Vegetable</h4><p>Lettuce, tomato, onion, olive, mushroom, bell pepper, provolone, mayo &amp; house dressing.</p></article>
+                <article class="menu-item"><h4>Meatball Sub</h4><p>Meatballs, meat sauce &amp; mozzarella.</p></article>
+                <article class="menu-item"><h4>Philly Steak</h4><p>Grilled steak with onion, peppers &amp; mushrooms.</p></article>
+              </div>
+            </div>
+
+            <div class="menu-cat">
+              <h4 class="cat-title">Famous Combination Subs</h4>
+              <div class="cat-items">
+                <article class="menu-item"><h4>Italian Sub</h4><p>Ham, cooked salami, pepperoni, provolone, lettuce, tomato, onion, mayo &amp; house dressing.</p></article>
+                <article class="menu-item"><h4>Super Sub</h4><p>Ham, turkey, roast beef, bacon, provolone, lettuce, tomato, onion, mayo &amp; house dressing.</p></article>
+              </div>
+            </div>
+          </section>
+
+          <!-- 08 WINGS & TENDERS -->
+          <section class="menu-group reveal" id="g-wings" data-scroll>
+            <header class="group-head">
+              <span class="group-num">08</span>
+              <h3>Wings &amp; Tenders</h3>
+            </header>
+            <p class="group-note">Choose your sauce: teriyaki, hot, sweet &amp; sour, garlic parmesan, mild, or BBQ. Served with celery and blue cheese or ranch.</p>
+            <div class="cat-items">
+              <article class="menu-item"><h4>Chicken Wings</h4><p>6 piece · 12 piece · 20 piece.</p></article>
+              <article class="menu-item"><h4>Chicken Fingers</h4><p>3 piece · 5 piece.</p></article>
+            </div>
+          </section>
+
+          <!-- 09 SALADS & SIDES -->
+          <section class="menu-group reveal" id="g-salads" data-scroll>
+            <header class="group-head">
+              <span class="group-num">09</span>
+              <h3>Salads &amp; Sides</h3>
+            </header>
+
+            <div class="menu-cat">
+              <h4 class="cat-title">Salads</h4>
+              <div class="cat-items">
+                <article class="menu-item"><h4>Greek Salad</h4><p>Lettuce, tomato, onion, cucumber, feta, kalamata olives &amp; pepperoncini. Add beef or chicken for an additional charge.</p></article>
+                <article class="menu-item"><h4>Country Greek Salad</h4><p>Tomato, cucumber, onion, peppers, feta &amp; olives — <em>no lettuce!</em></p></article>
+                <article class="menu-item"><h4>Antipasto Salad</h4><p>Ham, cooked salami, genoa salami, pepperoni, olives, provolone, lettuce, tomato, onion &amp; pepper.</p></article>
+                <article class="menu-item"><h4>Special Salad</h4><p>Roast beef, ham, turkey, bacon, mozzarella, lettuce, tomato, onion &amp; cucumber.</p></article>
+                <article class="menu-item"><h4>Tossed Salad</h4><p>Lettuce, tomato, onion, bell pepper &amp; cucumber.</p></article>
+                <article class="menu-item"><h4>Side Salads</h4><p>Side Greek salad or side tossed salad. Extra cheese, extra meat, gyro meat, or an extra cup of dressing available.</p></article>
+              </div>
+            </div>
+
+            <div class="menu-cat">
+              <h4 class="cat-title">Side Orders</h4>
+              <div class="cat-items">
+                <article class="menu-item"><h4>From the Kitchen</h4><p>Chicken breast · chicken tips · side of noodles · side of rice · Greek potatoes · meatballs or sausage · french fries.</p></article>
+                <article class="menu-item"><h4>By the Cup <span class="cat-sizes">4 oz · 8 oz</span></h4><p>Feta cheese · meat sauce · Greek olives · tzatziki sauce · Greek peppers.</p></article>
+              </div>
+            </div>
+          </section>
+
+          <!-- 10 KIDS, SWEETS & SIPS -->
+          <section class="menu-group reveal" id="g-sweets" data-scroll>
+            <header class="group-head">
+              <span class="group-num">10</span>
+              <h3>Kids, Sweets &amp; Sips</h3>
+            </header>
+
+            <div class="menu-cat">
+              <h4 class="cat-title">Children’s Menu <span class="cat-sizes">All served with a drink</span></h4>
+              <div class="cat-items">
+                <article class="menu-item"><h4>Personal Pita Pizza</h4><p>Cheese or one topping.</p></article>
+                <article class="menu-item"><h4>Child’s Spaghetti</h4><p>Served with bread.</p></article>
+                <article class="menu-item"><h4>Fried Chicken Tenders</h4><p>Two tenders with fries.</p></article>
+              </div>
+            </div>
+
+            <div class="menu-cat">
+              <h4 class="cat-title">Desserts</h4>
+              <div class="cat-items">
+                <article class="menu-item"><h4>Baklava</h4><p>Layers of phyllo, walnuts &amp; honey — the classic.</p></article>
+                <article class="menu-item"><h4>Cakes &amp; Slices</h4><p>Small cakes and slices, plus homemade tall cakes.</p></article>
+              </div>
+            </div>
+
+            <div class="menu-cat">
+              <h4 class="cat-title">Beverages</h4>
+              <div class="cat-items">
+                <article class="menu-item"><h4>Fountain &amp; More</h4><p>Tea, Coke, Diet Coke, Cherry Coke, Sprite &amp; pink lemonade. Free refills when you dine in; to-go cups 40¢.</p></article>
+              </div>
+            </div>
+          </section>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WINE BAND ============ -->
+    <section class="wine" data-scroll-section>
+      <div class="wine-media" aria-hidden="true">
+        <img src="images/red-wine.jpg" alt="" data-scroll data-scroll-speed="-2">
+      </div>
+      <div class="wine-copy container reveal" data-scroll>
+        <p class="eyebrow eyebrow-light"><span class="eb-rule"></span>From the bar</p>
+        <h2 class="display display-light"><span lang="el">Στην υγειά μας!</span> <em>— to our health.</em></h2>
+        <p>Ask to see the beer &amp; wine list: Mythos, the Greek lager, alongside your favorite domestics and imports — plus Greek wines and domestic reds &amp; whites by the glass.</p>
+        <p class="wine-small">See you at the counter.</p>
+      </div>
+      <div class="fret fret-navy" aria-hidden="true"></div>
+    </section>
+
+    <!-- ============ VISIT ============ -->
+    <section class="visit" id="visit" data-scroll-section>
+      <div class="container">
+        <div class="visit-head reveal" data-scroll>
+          <p class="eyebrow"><span class="eb-rule"></span>Visit</p>
+          <h2 class="display">Come <em>hungry.</em></h2>
+        </div>
+
+        <div class="visit-grid">
+          <div class="visit-col reveal" data-scroll>
+            <h3>Hours</h3>
+            <dl class="hours">
+              <div><dt>Monday – Friday</dt><dd>11:00 am – 9:00 pm</dd></div>
+              <div><dt>Saturday</dt><dd>11:30 am – 9:00 pm</dd></div>
+              <div><dt>Sunday</dt><dd>Closed — Sundays are for family</dd></div>
+            </dl>
+          </div>
+
+          <div class="visit-col reveal" data-scroll>
+            <h3>Find us</h3>
+            <address>
+              1082A Sunset Blvd<br>
+              West Columbia, SC 29169
+            </address>
+            <p class="visit-contact">
+              <a href="tel:+18037949240">803-794-9240</a><br>
+              <span class="visit-fax">Fax 803-794-8134</span><br>
+              <a href="mailto:info@nickshouseofpizzarestaurant.com">info@nickshouseofpizzarestaurant.com</a>
+            </p>
+            <a class="btn btn-outline" href="https://maps.google.com/?q=Nick%27s+House+of+Pizza,+1082A+Sunset+Blvd,+West+Columbia,+SC+29169" target="_blank" rel="noopener">Get directions</a>
+          </div>
+
+          <div class="visit-col reveal" data-scroll>
+            <h3>Good to know</h3>
+            <ul class="know-list">
+              <li>For faster take-out, call ahead.</li>
+              <li>Ask about our catering services.</li>
+              <li>Private rooms available.</li>
+              <li>Beer &amp; wine list at the counter.</li>
+            </ul>
+            <a class="btn btn-solid" href="tel:+18037949240">Call to order</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="site-footer" data-scroll-section>
+      <div class="fret fret-cream" aria-hidden="true"></div>
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span class="brand-name">Nick’s</span>
+          <span class="brand-sub">House of Pizza · Est. 1998</span>
+        </div>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="#story" data-scrollto>Story</a>
+          <a href="#menu" data-scrollto>Menu</a>
+          <a href="#visit" data-scrollto>Visit</a>
+          <a href="tel:+18037949240">803-794-9240</a>
+        </nav>
+        <p class="footer-greek" lang="el">Καλή όρεξη!</p>
+      </div>
+      <div class="container footer-small">
+        <p>© <span id="year">2026</span> Nick’s House of Pizza Restaurant · 1082A Sunset Blvd, West Columbia, SC 29169</p>
+        <p>Family-owned &amp; operated — not affiliated with any other local restaurant.</p>
+      </div>
+    </footer>
+
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
